@@ -1,0 +1,8 @@
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\obj\Debug\ExerciciosCSharp.csproj.AssemblyReference.cache
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\obj\Debug\ExerciciosCSharp.csproj.CoreCompileInputs.cache
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\bin\Debug\ExerciciosCSharp.exe.config
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\bin\Debug\ExerciciosCSharp.exe
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\bin\Debug\ExerciciosCSharp.pdb
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\obj\Debug\ExerciciosCSharp.exe
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\obj\Debug\ExerciciosCSharp.pdb
+C:\Users\danie\Desktop\ExerciciosCSharp\ExerciciosCSharp\ExerciciosCSharp\obj\Debug\ExerciciosCSharp.exe.config

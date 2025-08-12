@@ -1,0 +1,8 @@
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\obj\Debug\JogarDados.csproj.AssemblyReference.cache
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\obj\Debug\JogarDados.csproj.CoreCompileInputs.cache
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\bin\Debug\JogarDados.exe.config
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\bin\Debug\JogarDados.exe
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\bin\Debug\JogarDados.pdb
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\obj\Debug\JogarDados.exe
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\obj\Debug\JogarDados.pdb
+C:\Users\danie\Desktop\ExerciciosCSharp\JogarDados\JogarDados\obj\Debug\JogarDados.exe.config
